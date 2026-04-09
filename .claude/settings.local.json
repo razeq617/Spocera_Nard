@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:dribbble.com)",
+      "Bash(cd:*)",
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(\"D:/Projects/Spocera Website/client/public/favicon.svg\":*)",
+      "Bash(npx vite:*)",
+      "Bash(node -e \"const m = require\\(''lucide-react''\\); console.log\\(Object.keys\\(m\\).filter\\(k => k.match\\(/facebook|twitter|instagram|youtube|globe|share|link/i\\)\\).join\\('', ''\\)\\)\")",
+      "Bash(find 'D:/Projects/Spocera Website' -type f -not -path */node_modules/* -not -path */.git/* -not -path */dist/*)",
+      "WebSearch"
+    ]
+  }
+}
